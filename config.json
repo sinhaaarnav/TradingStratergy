@@ -1,0 +1,10 @@
+{
+    "api_key": "uAqG4YPmw6ybvfHcjYrn86jSYTJuoL",
+    "api_secret":"4kyRvc4yyId0GQHlw1IAmOIC98q6jtL9kC9PuJWB7bEwo96rg2ZaIOIR4GdS",
+    "expiry_date": "03-03-2026",   
+    "testnet": false,                
+    "paper_mode": true,
+    "qty_per_trade": 1, 
+    "max_strikes": 10,
+    "daily_loss_cap": -5
+}   
